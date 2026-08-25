@@ -32,3 +32,5 @@ streamlit run app.py
 ##  Deployed online with streamlit cloud
 
 The streamlit app link for this 
+https://loan-default-prediction-app-j2bhc3m6nvze6pvt5mnfjd.streamlit.app/
+
