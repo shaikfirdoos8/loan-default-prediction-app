@@ -27,3 +27,8 @@ Install dependencies:
    pip install -r requirements.txt
 
 streamlit run app.py
+
+```
+##  Deployed online with streamlit cloud
+
+The streamlit app link for this 
